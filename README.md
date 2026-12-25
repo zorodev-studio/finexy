@@ -35,3 +35,27 @@
 <p align="center">
   <a href="https://github.com/zorodev-studio"><img src="assets/btn-studio.svg" height="50" alt="More from Zorodev"></a>
 </p>
+
+<details>
+<summary>Read this page as text</summary>
+
+**finexy**: A calm, watch-only monitor for a trading account.
+
+**What it does**
+
+- **Live account**: Positions, holdings and P&L on every tick
+- **Charts**: One minute to one day, with buy and sell markers
+- **Signals**: Your own rules on RSI, EMA, MACD and VWAP
+- **Alerts**: Price levels, order fills and rejections
+- **Delivery**: In the app, by email and on WhatsApp
+- **Health**: Tells you the moment a price feed stops
+
+**Built with:** Next.js, FastAPI, PostgreSQL, TypeScript, Python, Railway
+
+**Status:** Live demo coming soon
+
+**Source code:** private. This page shows what it is, how it looks and where it runs.
+
+**Contact:** [zorodev.exe@gmail.com](mailto:zorodev.exe@gmail.com?subject=finexy)
+
+</details>
